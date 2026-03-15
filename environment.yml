@@ -1,0 +1,25 @@
+name: pacman
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  # core libraries
+  - python=3.10
+  - numpy>=1.17
+  - pandas>=1.2
+  # statistical libraries
+  - statsmodels
+  - scikit-learn
+  # plotting libraries
+  - matplotlib
+  - seaborn
+  - plotnine
+  # interaction support
+  - notebook
+  - jupyterlab
+  - jupyterlab_vim
+  - pynvim
+  - neovim
+  - npm
+  - npm:
+      - pyright

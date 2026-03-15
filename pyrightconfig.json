@@ -1,0 +1,4 @@
+{
+  "venvPath": "/opt/homebrew/Caskroom/miniconda/base/envs/",
+  "venv": "pacman" // Replace with your Conda environment name if using a specific one
+}
